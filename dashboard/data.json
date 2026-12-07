@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-08T03:22:00+05:00",
-  "asOfNote": "Initial published snapshot. Scheduled runs update this file after each completed window.",
+  "asOf": "2026-12-07T22:47:06.377Z",
+  "asOfNote": "Bee On Main marketplace concept revised and verified live; scheduled regional runs update this public summary.",
   "nextRun": "2026-12-08T07:00:00+05:00",
   "dailyTarget": 12,
   "dailyEmailCap": 30,
@@ -78,10 +78,19 @@
       "region": "Pratt, Kansas · US",
       "status": "Live concept · outreach held",
       "url": "https://huzaifali24.github.io/Kodex-website-preview/the-bee-on-main-pratt/",
-      "note": "Official website not found in verified public checks. No relevant invitation to send the concept has been found."
+      "note": "Concept revised around the verified indoor vendor marketplace and seller spaces. Outreach remains held; no qualifying invitation was found."
     }
   ],
   "activity": [
+    {
+      "date": "8 Dec 2026",
+      "window": "US concept revision",
+      "checked": null,
+      "verified": null,
+      "live": 1,
+      "pitches": 0,
+      "note": "Bee On Main concept revised for shoppers and vendors, verified live; no email sent."
+    },
     {
       "date": "8 Dec 2026",
       "window": "Ad hoc US example",
