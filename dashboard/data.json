@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-07T22:47:06.377Z",
-  "asOfNote": "Bee On Main marketplace concept revised and verified live; scheduled regional runs update this public summary.",
-  "nextRun": "2026-12-08T07:00:00+05:00",
+  "asOf": "2026-12-07T23:00:07.327Z",
+  "asOfNote": "Campaign closed at the user's request. No further scheduled outreach is active in these four regional tasks.",
+  "nextRun": null,
   "dailyTarget": 12,
   "dailyEmailCap": 30,
   "markets": [
@@ -84,6 +84,15 @@
   "activity": [
     {
       "date": "8 Dec 2026",
+      "window": "Campaign closed",
+      "checked": null,
+      "verified": null,
+      "live": null,
+      "pitches": 0,
+      "note": "Four regional schedules paused at the user's request. No further campaign runs."
+    },
+    {
+      "date": "8 Dec 2026",
       "window": "US concept revision",
       "checked": null,
       "verified": null,
@@ -109,5 +118,6 @@
       "pitches": 0,
       "note": "Six tailored clarification emails accepted by Hostinger; these were not website concept pitches."
     }
-  ]
+  ],
+  "status": "closed"
 }
